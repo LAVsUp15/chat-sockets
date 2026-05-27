@@ -12,7 +12,7 @@ import java.util.Scanner;
  */
 public class Cliente {
 
-    // ── Configuración de red (debe coincidir con Servidor) ────
+    // ── Configuración de red (no olvides debe coincidir con Servidor) ────
     private static final String IP_SERVIDOR = "127.0.0.1";
     private static final int    PUERTO      = 5000;
 
